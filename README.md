@@ -9,4 +9,4 @@ I'm a fourth-year **Computing Science & Business Administration** student at **S
 ### Featured Projects
 - **[Social Sentiment Analyzer](https://github.com/Sha-k1/social-sentiment-analyzer)** — Streamlit app comparing TF-IDF Logistic Regression (1–3 n-grams, 15,000 features) and calibrated NLTK VADER (±0.35 threshold) on star-rating reviews.
 - **[Spokesfan Website](https://spokesfan-web-redesign.netlify.app/)** — Four-page static marketing website built with HTML, CSS, and JavaScript and deployed on Netlify.
-- **[Data Analytics Course Project](https://github.com/YOUR-USERNAME/YOUR-DATA-REPO)** — End-to-end exploratory data analysis, cleaning, and visualization study completed for coursework.
+- **[Data Analytics Course Project](https://github.com/Sha-k1/Data-Analytics-Course-Project)** — End-to-end exploratory data analysis, cleaning, and visualization study completed for coursework.

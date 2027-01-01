@@ -7,5 +7,5 @@ I'm a fourth-year **Computing Science & Business Administration** student at **S
 - **Connect:** [LinkedIn](https://www.linkedin.com/in/muhammad-shaheer-cs) · shaheerk.edu@gmail.com
 
 ### Featured Projects
-- **[Spokesfan Website]([https://spokesfan-web-redesign.netlify.app/](https://spokesfan-web-redesign.netlify.app/))** — Four-page static marketing website built with HTML, CSS, and JavaScript and deployed on Netlify.
+- **[Spokesfan Website](https://spokesfan-web-redesign.netlify.app/)** — Four-page static marketing website built with HTML, CSS, and JavaScript and deployed on Netlify.
 - **[Data Analytics Course Project](https://github.com/YOUR-USERNAME/YOUR-DATA-REPO)** — End-to-end exploratory data analysis, cleaning, and visualization study completed for coursework.
